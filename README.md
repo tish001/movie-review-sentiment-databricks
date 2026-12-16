@@ -37,7 +37,7 @@ Both models were evaluated on the **same 500 randomly sampled test reviews**.
 | TF-IDF + Logistic Regression (trained on IMDb) | 88.0% |
 | Pretrained DistilBERT (no fine-tuning) | 87.4% |
 
-![Accuracy comparison]
+Accuracy comparison
 
 *The y-axis starts at 0.80 to make the small difference visible.*
 
@@ -51,7 +51,6 @@ Both models were evaluated on the **same 500 randomly sampled test reviews**.
 
 Both runs (the TF-IDF baseline and the DistilBERT comparison) are tracked in one MLflow experiment, and the baseline model is registered in Unity Catalog.
 
-![MLflow runs] 
 
 ## Limitations
 
